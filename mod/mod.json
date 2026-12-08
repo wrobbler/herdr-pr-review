@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "palette": [
+    {"title": "Refresh pull requests", "command": "bitbucket-review.refresh", "group": "Review"},
+    {"title": "Open PR review guide", "command": "bitbucket-review.guide", "group": "Review"}
+  ]
+}
